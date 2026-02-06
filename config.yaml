@@ -9,21 +9,22 @@
 # ──────────────────────────────────────────────────────────
 # Browser Settings
 # ──────────────────────────────────────────────────────────
-headless: true              # Run browser in headless mode (no GUI)
+headless: false              # Run browser in headless mode (no GUI)
 timeout: 20000             # Page load timeout in milliseconds
 
 # ──────────────────────────────────────────────────────────
 # Scraping Settings
 # ──────────────────────────────────────────────────────────
-sortBy: "relevance"        # Sort order for reviews
+sortBy: "newest"        # Sort order for reviews
                           # Options: "newest", "highest", "lowest", "relevance"
                           # - newest:    Most recent reviews first
                           # - highest:   Highest rated reviews first (5 stars)
                           # - lowest:    Lowest rated reviews first (1 star)
                           # - relevance: Google's default sorting
 
-maxScrolls: 250            # Maximum scroll attempts (safety limit)
-scrollDelay: 800           # Delay between scrolls in milliseconds
+maxScrolls: 1000            # Maximum scroll attempts (safety limit)
+scrollDelay: 100           # Delay between scrolls in milliseconds
+targetCount: 500
 
 # ──────────────────────────────────────────────────────────
 # Output Settings
